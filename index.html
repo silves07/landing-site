@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}}. Transforme sua vida com nossa solução inovadora. Comece agora!">
+    <meta name="theme-color" content="#0a0e27">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}}">
+    <meta property="og:description" content="Solução completa para {{SERVICO_PRINCIPAL}}. Comece agora e veja resultados em dias!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seu-usuario.github.io/landing-site/">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text={{NOME_MARCA}}">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}}">
+    <meta name="twitter:description" content="Comece agora e transforme seus resultados.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630?text={{NOME_MARCA}}">
+    
+    <!-- JSON-LD Product/Offer -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "{{NOME_MARCA}}",
+        "description": "{{SERVICO_PRINCIPAL}} - Solução completa e inovadora",
+        "image": "https://via.placeholder.com/400x300?text={{NOME_MARCA}}",
+        "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "BRL",
+            "lowPrice": "99.00",
+            "highPrice": "299.00"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "ratingCount": "500"
+        }
+    }
+    </script>
+    
+    <title>{{NOME_MARCA}} - {{SERVICO_PRINCIPAL}} | Comece Agora</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%2364FFDA' width='100' height='100' rx='20'/><text y='65' font-size='50' fill='%230a0e27' text-anchor='middle' x='50'>✓</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navegação principal">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Voltar ao topo">{{NOME_MARCA}}</a>
+            <ul class="nav-menu">
+                <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+                <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                <li><a href="#precos" class="nav-link">Planos</a></li>
+                <li><a href="#cta" class="nav-link">Começar</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">{{SERVICO_PRINCIPAL}}</h1>
+            <p class="hero-subtitle">Transforme seus resultados em dias, não em meses</p>
+            <p class="hero-description">A solução completa que você procurava. Simples, eficaz e comprovada por milhares de clientes.</p>
+            <a href="#precos" class="cta-button primary" aria-label="Começar agora">Começar Agora</a>
+        </div>
+    </section>
+
+    <!-- Benefícios Section -->
+    <section id="beneficios" class="section benefits">
+        <div class="container">
+            <h2 class="section-title">Por Que Escolher {{NOME_MARCA}}?</h2>
+            <div class="benefits-grid">
+                <article class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Rápido e Eficiente</h3>
+                    <p>Veja resultados em poucos dias. Nossa solução é otimizada para máxima performance.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Focado em Resultados</h3>
+                    <p>Cada feature foi desenvolvida pensando em seu sucesso e crescimento.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Seguro e Confiável</h3>
+                    <p>Proteção de dados de primeira classe e suporte 24/7 sempre disponível.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Melhor Custo-Benefício</h3>
+                    <p>Investimento que se paga rapidamente com os resultados que você alcança.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">📱</div>
+                    <h3>Acesso em Qualquer Lugar</h3>
+                    <p>Funciona perfeitamente em desktop, tablet e mobile. Sempre sincronizado.</p>
+                </article>
+
+                <article class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Escalável</h3>
+                    <p>Cresce com você. Comece simples e expanda conforme suas necessidades.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova Social - Depoimentos -->
+    <section id="depoimentos" class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Incrível! Meus resultados triplicaram em apenas 30 dias. Recomendo para todos!"</p>
+                    <p class="testimonial-author">— Ana Silva</p>
+                    <p class="testimonial-role">Empreendedora</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Melhor investimento que já fiz. O ROI foi imediato e continua crescendo."</p>
+                    <p class="testimonial-author">— Carlos Mendes</p>
+                    <p class="testimonial-role">Empresário</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Suporte excepcional e produto de qualidade. Não tenho palavras para descrever!"</p>
+                    <p class="testimonial-author">— Marina Costa</p>
+                    <p class="testimonial-role">Consultora</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantia/Confiança -->
+    <section class="section trust">
+        <div class="container">
+            <div class="trust-content">
+                <div class="trust-icon">🏆</div>
+                <h3>Garantia de 30 Dias</h3>
+                <p>Não gostou? Devolvemos 100% do seu dinheiro, sem perguntas. Sua satisfação é nossa prioridade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preços Section -->
+    <section id="precos" class="section pricing">
+        <div class="container">
+            <h2 class="section-title">Escolha Seu Plano</h2>
+            <div class="pricing-grid">
+                <article class="pricing-card">
+                    <h3>Básico</h3>
+                    <div class="price">
+                        <span class="currency">R$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Acesso completo</li>
+                        <li>✓ Suporte por email</li>
+                        <li>✓ Atualizações mensais</li>
+                        <li>✗ Suporte prioritário</li>
+                        <li>✗ Consultoria pessoal</li>
+                    </ul>
+                    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá,%20gostaria%20de%20contratar%20o%20plano%20Básico" class="cta-button secondary" target="_blank" rel="noopener noreferrer" aria-label="Escolher plano Básico">Escolher Plano</a>
+                </article>
+
+                <article class="pricing-card featured">
+                    <div class="badge">Mais Popular</div>
+                    <h3>Profissional</h3>
+                    <div class="price">
+                        <span class="currency">R$</span>
+                        <span class="amount">199</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Tudo do Básico</li>
+                        <li>✓ Suporte prioritário</li>
+                        <li>✓ Recursos avançados</li>
+                        <li>✓ Consultoria mensal</li>
+                        <li>✗ Consultoria semanal</li>
+                    </ul>
+                    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá,%20gostaria%20de%20contratar%20o%20plano%20Profissional" class="cta-button primary" target="_blank" rel="noopener noreferrer" aria-label="Escolher plano Profissional">Escolher Plano</a>
+                </article>
+
+                <article class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">
+                        <span class="currency">R$</span>
+                        <span class="amount">299</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <ul class="features-list">
+                        <li>✓ Tudo do Profissional</li>
+                        <li>✓ Consultoria semanal</li>
+                        <li>✓ Suporte 24/7</li>
+                        <li>✓ Recursos customizados</li>
+                        <li>✓ Gerente dedicado</li>
+                    </ul>
+                    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá,%20gostaria%20de%20contratar%20o%20plano%20Enterprise" class="cta-button secondary" target="_blank" rel="noopener noreferrer" aria-label="Escolher plano Enterprise">Escolher Plano</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="cta" class="section cta-final">
+        <div class="container">
+            <h2>Pronto para Transformar Seus Resultados?</h2>
+            <p>Junte-se a milhares de clientes satisfeitos. Comece agora mesmo!</p>
+            <a href="https://wa.me/55{{WHATSAPP}}?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20{{NOME_MARCA}}" class="cta-button primary large" target="_blank" rel="noopener noreferrer" aria-label="Começar agora">Começar Agora</a>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/55{{WHATSAPP}}?text=Olá,%20gostaria%20de%20informações%20sobre%20{{NOME_MARCA}}" class="whatsapp-button" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensagem via WhatsApp" title="Chat via WhatsApp">
+        <span>💬</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 {{NOME_MARCA}}. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ para seu sucesso.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
